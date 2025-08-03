@@ -1,0 +1,5 @@
+transformers==4.46.0
+streamlit==1.39.0
+requests==2.31.0
+beautifulsoup4==4.12.3
+torch==2.4.1
